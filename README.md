@@ -7,7 +7,7 @@
 ## 1. Electrical Specification
 To ensure stability, noise immunity, and compatibility with modern microcontrollers, the OGP utilizes a dual-voltage rail system.
 
-* **Logic Level:** 5V DC. All SDA, SCL, and EN lines must operate at 3.3V logic.
+* **Logic Level:** 5V DC. All SDA, SCL, and EN lines must operate at 5V logic.
 * **Logic Power:** 5V DC. Used to power microcontrollers  and sensors.
 * **System Power:** 12V DC. Dedicated high-current rail for actuators (pumps, fans, LED arrays).
 * **Common Ground:** All modules MUST share a common GND reference.
